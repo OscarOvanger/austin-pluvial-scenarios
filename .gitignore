@@ -1,0 +1,8 @@
+data/
+outputs/
+.deps/
+.conda/
+__pycache__/
+*.pyc
+*.tif
+*.tiff
